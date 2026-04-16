@@ -66,7 +66,7 @@ export async function GET() {
       }
     ]);
 
-    return NextResponse.json({ message: 'Database seeded successfully', user, tasksCount: tasks.length });
+    return NextResponse.json({ message: 'Database seeded successfully', tasksCount: tasks.length });
   } catch (error) {
     console.error(error);
     return NextResponse.json({ error: 'Error seeding database' }, { status: 500 });
